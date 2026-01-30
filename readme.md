@@ -16,7 +16,7 @@
 - 极客玩家：结合Tailscale等工具打洞，将旧安卓设备作为低功耗私人云服务器
 
 ## 获取方式
-- 官网：https://www.gimao.space/ 或 https://www.gimao.top/[^1^]
+- 官网：https://www.gimao.space/ 或 https://www.gimao.top/
 - 应用商店：应用宝搜索"吉猫·晓记"
 
 ## 教程文档：
